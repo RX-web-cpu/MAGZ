@@ -1,0 +1,27 @@
+/* استایل‌های اختصاصی صفحه اصلی MAGZ */
+.home-page .hero {
+    isolation: isolate;
+}
+.home-page .featured-image img,
+.home-page .article-card img {
+    display: block;
+}
+.home-page .article-card:focus-within,
+.home-page a:focus-visible {
+    outline: 2px solid var(--purple);
+    outline-offset: 4px;
+}
+.home-page .categories a:focus-visible {
+    color: var(--text);
+    background: #7455cf;
+}
+@media (prefers-reduced-motion: reduce) {
+    .home-page *,
+    .home-page *::before,
+    .home-page *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
